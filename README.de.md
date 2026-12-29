@@ -62,7 +62,7 @@ Sie können auf Englisch, Französisch, Deutsch oder Luxemburgisch schreiben. We
 
 ## Wie es aufgebaut ist
 
-Die Website besteht aus einfachem HTML, CSS und JavaScript, ohne Build-Schritt und ohne fremden Code. Die Dateien sind im [englischen README](README.md#how-it-is-built) beschrieben.
+Die Website besteht aus einfachem HTML, CSS und JavaScript, ohne Build-Schritt und ohne fremden Code. Die Website wird aus dem Branch `main` dieses Repositorys veröffentlicht. Die Dateien sind im [englischen README](README.md#how-it-is-built) beschrieben.
 
 Zum Ausprobieren auf dem eigenen Computer:
 

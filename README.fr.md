@@ -62,7 +62,7 @@ Vous pouvez écrire en anglais, en français, en allemand ou en luxembourgeois. 
 
 ## Comment il est construit
 
-Le site est fait de HTML, CSS et JavaScript simples, sans étape de compilation et sans code extérieur. Les fichiers sont décrits dans le [README anglais](README.md#how-it-is-built).
+Le site est fait de HTML, CSS et JavaScript simples, sans étape de compilation et sans code extérieur. Le site web est publié à partir de la branche `main` de ce dépôt. Les fichiers sont décrits dans le [README anglais](README.md#how-it-is-built).
 
 Pour l'essayer sur votre ordinateur :
 

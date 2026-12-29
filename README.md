@@ -62,7 +62,7 @@ You can write in English, French, German or Luxembourgish. If you would rather n
 
 ## How it is built
 
-The site is plain HTML, CSS and JavaScript. There is no build step for the site and no outside code.
+The site is plain HTML, CSS and JavaScript. There is no build step for the site and no outside code. The website is published from the `main` branch of this repository.
 
 | File | Purpose |
 |---|---|

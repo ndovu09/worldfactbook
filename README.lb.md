@@ -64,7 +64,7 @@ Dir kënnt op Englesch, Franséisch, Däitsch oder Lëtzebuergesch schreiwen. Wi
 
 ## Wéi en opgebaut ass
 
-De Site besteet aus einfachem HTML, CSS a JavaScript, ouni Build-Schrëtt an ouni frieme Code. D'Dateie sinn am [englesche README](README.md#how-it-is-built) beschriwwen.
+De Site besteet aus einfachem HTML, CSS a JavaScript, ouni Build-Schrëtt an ouni frieme Code. De Site gëtt aus dem Branch `main` vun dësem Repository publizéiert. D'Dateie sinn am [englesche README](README.md#how-it-is-built) beschriwwen.
 
 Fir en um eegene Computer auszeprobéieren:
 
