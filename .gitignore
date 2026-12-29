@@ -1,0 +1,11 @@
+# World Factbook: files that stay on this computer.
+# Everything NOT listed here goes to GitHub and from there to worldfactbook.ovh.
+
+# Old packaged copy of the site (the live files are in this top folder, the build tools in tools/)
+worldfactbook-v2/
+
+# Folders and files that Android Studio and the operating system add
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

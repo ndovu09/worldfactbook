@@ -1,0 +1,17 @@
+# World Factbook – server settings for Apache (OVH)
+AddType application/manifest+json .webmanifest
+AddDefaultCharset utf-8
+AddCharset utf-8 .js .css .webmanifest
+
+# The service worker and the page must never be cached by the browser,
+# otherwise visitors can get stuck on an old version.
+<FilesMatch "^(sw\.js|index\.html)$">
+  Header set Cache-Control "no-cache"
+</FilesMatch>
+
+Options -Indexes
+
+# The site is published from a Git repository. Keep Git's own folder off the public website.
+<IfModule mod_alias.c>
+  RedirectMatch 404 ^/\.git(/|$)
+</IfModule>

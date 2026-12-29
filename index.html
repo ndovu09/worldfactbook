@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>World Factbook 2026 · Dyson-Mills</title>
+<meta name="description" content="Dyson-Mills World Factbook 2026: profiles of 195 countries, comparisons, a glossary and a quiz in English, French, German and Luxembourgish.">
+<meta name="theme-color" content="#1a252f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Factbook">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#main" id="skip">Skip to content</a>
+<div id="app">
+  <aside id="sidebar" aria-label="Navigation">
+    <div class="brand">
+      <div class="brand-row">
+        <img src="icons/icon-192.png" alt="" width="36" height="36">
+        <div><h1 id="t-app">World Factbook</h1><p id="t-sub">Dyson-Mills · Global Factbook 2026</p></div>
+        <button class="icon-btn only-mobile" id="close-menu" aria-label="Close">✕</button>
+      </div>
+      <label class="lang"><span class="sr" id="t-lang">Language</span>
+        <select id="lang">
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+          <option value="de">Deutsch</option>
+          <option value="lb">Lëtzebuergesch</option>
+        </select>
+      </label>
+    </div>
+    <nav class="tabs" id="tabs"></nav>
+    <div class="finder">
+      <input type="search" id="search" autocomplete="off" aria-label="Search">
+      <div class="chips" id="chips" role="group"></div>
+      <p class="count" id="count" aria-live="polite"></p>
+    </div>
+    <ul class="list" id="list"></ul>
+  </aside>
+  <div id="scrim" hidden></div>
+  <main id="main" tabindex="-1">
+    <header class="topbar only-mobile">
+      <button class="icon-btn" id="open-menu" aria-label="Menu" aria-controls="sidebar" aria-expanded="false">☰</button>
+      <span id="topbar-title">World Factbook</span>
+    </header>
+    <div id="view"></div>
+    <footer class="site-foot" id="site-foot"></footer>
+  </main>
+</div>
+<dialog id="gloss"><form method="dialog"><h2 id="gloss-h"></h2><p id="gloss-p"></p><div class="dlg-actions"><button type="button" class="btn ghost" id="gloss-all"></button><button class="btn" id="gloss-close" value="close">OK</button></div></form></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<script src="i18n.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
